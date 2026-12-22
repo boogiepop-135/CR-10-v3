@@ -1,0 +1,50 @@
+﻿{
+    "elefant_foot_compensation":  "0.15",
+    "from":  "User",
+    "inherits":  "0.20mm Standard @Creality CR10V3 0.4",
+    "initial_layer_line_width":  "0.22",
+    "initial_layer_speed":  [
+                                "20"
+                            ],
+    "inner_wall_line_width":  "0.22",
+    "inner_wall_speed":  "20",
+    "internal_solid_infill_line_width":  "0.22",
+    "internal_solid_infill_speed":  [
+                                        "60"
+                                    ],
+    "line_width":  "0.22",
+    "name":  "0.10mm PLA Test @CR-10 V3 0.2",
+    "outer_wall_line_width":  "0.22",
+    "outer_wall_speed":  "15",
+    "print_extruder_id":  [
+                              "1"
+                          ],
+    "print_extruder_variant":  [
+                                   "Direct Drive Standard"
+                               ],
+    "print_settings_id":  "0.20mm Standard @Creality CR10V3 0.4 - Copiar",
+    "slowdown_for_curled_perimeters":  [
+                                           "1"
+                                       ],
+    "sparse_infill_line_width":  "0.22",
+    "sparse_infill_pattern":  "gyroid",
+    "sparse_infill_speed":  "25",
+    "support_line_width":  "0.22",
+    "support_on_build_plate_only":  "1",
+    "support_style":  "default",
+    "support_type":  "tree(auto)",
+    "top_shell_layers":  "4",
+    "top_surface_line_width":  "0.22",
+    "top_surface_speed":  [
+                              "40"
+                          ],
+    "travel_speed":  [
+                         "250"
+                     ],
+    "version":  "2.3.2.90",
+    "xy_hole_compensation":  "0.2",
+    "layer_height":  "0.10",
+    "initial_layer_height":  "0.12",
+    "min_layer_time":  "10",
+    "cooling_fan_speed":  "100"
+}
