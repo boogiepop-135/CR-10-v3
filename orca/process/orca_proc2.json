@@ -1,0 +1,38 @@
+﻿{
+    "enable_support":  "1",
+    "from":  "User",
+    "inherits":  "0.20mm Standard @Creality CR-10 V3 0.4 nozzle",
+    "initial_layer_line_width":  "0.50",
+    "initial_layer_speed":  "25",
+    "inner_wall_line_width":  "0.42",
+    "inner_wall_speed":  "120",
+    "internal_solid_infill_line_width":  "0.22",
+    "internal_solid_infill_speed":  "60",
+    "line_width":  "0.42",
+    "name":  "0.20mm Standard @CR-10 V3 0.4 (desde 0.2)",
+    "outer_wall_line_width":  "0.42",
+    "outer_wall_speed":  "100",
+    "print_extruder_id":  [
+                              "1"
+                          ],
+    "print_extruder_variant":  [
+                                   "Direct Drive Standard"
+                               ],
+    "print_settings_id":  "0.20mm 0.4",
+    "skirt_loops":  "1",
+    "sparse_infill_density":  "20%",
+    "sparse_infill_line_width":  "0.22",
+    "sparse_infill_pattern":  "rectilinear",
+    "sparse_infill_speed":  "150",
+    "support_line_width":  "0.22",
+    "support_on_build_plate_only":  "1",
+    "support_style":  "default",
+    "support_top_z_distance":  "0.28",
+    "support_type":  "tree(auto)",
+    "top_shell_layers":  "3",
+    "top_surface_line_width":  "0.22",
+    "top_surface_speed":  "80",
+    "travel_speed":  "250",
+    "version":  "2.3.2.75",
+    "wall_loops":  "3"
+}
