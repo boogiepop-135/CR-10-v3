@@ -20,4 +20,15 @@
 	"printer_extruder_variant": ["Direct Drive Standard"],
 	"printer_settings_id": "CR-10 V3 0.2 nozzle",
 	"version": "2.5.2.0"
+,
+	"bed_size_x": "250",
+	"bed_size_y": "270",
+	"printable_area_x": "250",
+	"printable_area_y": "270",
+	"machine_min_x": "0",
+	"machine_max_x": "250",
+	"machine_min_y": "0",
+	"machine_max_y": "270",
+	"machine_min_z": "0",
+	"machine_max_z": "400"
 }
