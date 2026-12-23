@@ -1,0 +1,32 @@
+{
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"6"
+	],
+	"filament_retraction_length": [
+		"0.6"
+	],
+	"filament_retraction_speed": [
+		"35"
+	],
+	"filament_settings_id": [
+		"Creality Generic PLA - Copiar"
+	],
+	"flow_ratio": "1.02",
+	"from": "User",
+	"initial_layer_flow_ratio": "1.02",
+	"inherits": "Generic PLA @Creality",
+	"name": "Creality Generic PLA - Copiar",
+	"nozzle_temperature": [
+		"205"
+	],
+	"nozzle_temperature_initial_layer": [
+		"205"
+	],
+	"slow_down_layer_time": [
+		"0"
+	],
+	"version": "2.3.2.75"
+}
