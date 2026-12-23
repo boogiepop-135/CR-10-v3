@@ -1,0 +1,32 @@
+{
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"15"
+	],
+	"filament_retraction_length": [
+		"0.8"
+	],
+	"filament_retraction_speed": [
+		"35"
+	],
+	"filament_settings_id": [
+		"PLA Volcano 0.6"
+	],
+	"flow_ratio": "1.02",
+	"from": "User",
+	"initial_layer_flow_ratio": "1.02",
+	"inherits": "Generic PLA @Creality",
+	"name": "PLA Volcano 0.6",
+	"nozzle_temperature": [
+		"210"
+	],
+	"nozzle_temperature_initial_layer": [
+		"210"
+	],
+	"slow_down_layer_time": [
+		"5"
+	],
+	"version": "2.5.2.0"
+}
