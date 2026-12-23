@@ -1,0 +1,44 @@
+﻿{
+    "compatible_printers":  [
+                                "da Vinci 1.0 (Repetier)"
+                            ],
+    "filament_deretraction_speed":  [
+                                        "20"
+                                    ],
+    "filament_extruder_variant":  [
+                                      "Direct Drive Standard"
+                                  ],
+    "filament_max_volumetric_speed":  [
+                                          "5"
+                                      ],
+    "filament_retract_when_changing_layer":  [
+                                                 "1"
+                                             ],
+    "filament_retraction_length":  [
+                                       "0.6"
+                                   ],
+    "filament_retraction_speed":  [
+                                      "30"
+                                  ],
+    "filament_settings_id":  [
+                                 "PLA da Vinci 1.0"
+                             ],
+    "filament_wipe":  [
+                          "1"
+                      ],
+    "filament_wipe_distance":  [
+                                   "1"
+                               ],
+    "from":  "User",
+    "inherits":  "Generic PLA @Creality",
+    "name":  "PLA da Vinci 1.0",
+    "nozzle_temperature":  [
+                               "210"
+                           ],
+    "nozzle_temperature_initial_layer":  [
+                                             "215"
+                                         ],
+    "version":  "2.5.2.0",
+    "flow_ratio":  "1.02",
+    "initial_layer_flow_ratio":  "1.02"
+}

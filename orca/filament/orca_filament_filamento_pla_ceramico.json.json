@@ -1,0 +1,32 @@
+﻿{
+    "filament_extruder_variant":  [
+                                      "Direct Drive Standard"
+                                  ],
+    "filament_max_volumetric_speed":  [
+                                          "17"
+                                      ],
+    "filament_retraction_length":  [
+                                       "1.2"
+                                   ],
+    "filament_retraction_speed":  [
+                                      "35"
+                                  ],
+    "filament_settings_id":  [
+                                 "filamento pla ceramico"
+                             ],
+    "from":  "User",
+    "inherits":  "Creality Generic PLA",
+    "name":  "filamento pla ceramico",
+    "nozzle_temperature":  [
+                               "230"
+                           ],
+    "nozzle_temperature_initial_layer":  [
+                                             "230"
+                                         ],
+    "slow_down_layer_time":  [
+                                 "0"
+                             ],
+    "version":  "2.3.2.75",
+    "flow_ratio":  "1.02",
+    "initial_layer_flow_ratio":  "1.02"
+}

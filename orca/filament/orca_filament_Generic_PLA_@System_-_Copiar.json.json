@@ -1,0 +1,23 @@
+﻿{
+    "compatible_printers":  [
+                                "MyKlipper 0.4 nozzle"
+                            ],
+    "filament_extruder_variant":  [
+                                      "Direct Drive Standard"
+                                  ],
+    "filament_max_volumetric_speed":  [
+                                          "17"
+                                      ],
+    "filament_retraction_length":  [
+                                       "0.8"
+                                   ],
+    "filament_settings_id":  [
+                                 "Generic PLA @System - Copiar"
+                             ],
+    "from":  "User",
+    "inherits":  "Generic PLA @System",
+    "name":  "Generic PLA @System - Copiar",
+    "version":  "2.4.0.3",
+    "flow_ratio":  "1.02",
+    "initial_layer_flow_ratio":  "1.02"
+}
