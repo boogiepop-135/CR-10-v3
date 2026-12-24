@@ -1,4 +1,4 @@
-# Versiones detectadas 2026-12-23
+# Versiones detectadas 2026-12-24
 ```
 NAME="Linux Mint"
 VERSION="22.3 (Zena)"
