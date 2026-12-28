@@ -1,4 +1,4 @@
-# Versiones detectadas 2026-12-27
+# Versiones detectadas 2026-12-28
 ```
 NAME="Linux Mint"
 VERSION="22.3 (Zena)"
@@ -9,6 +9,6 @@ python: Python 3.12.3
 samba:      Version 4.19.5-Ubuntu
 rclone:     rclone v1.75.1
 nginx version: nginx/1.24.0 (Ubuntu)
-MCU:        SKR2 stm32f407xx 
+MCU:        SKR2 stm32f407xx usb-Klipper_stm32f407xx_3A002E000547393438343535-if00
 host:       levi-Lenovo-G560e / 20107               
 ```
